@@ -1,0 +1,30 @@
+diff --git a/threestudio/utils/ops.py b/threestudio/utils/ops.py
+index 1e09e68..c3dbdf2 100644
+--- a/threestudio/utils/ops.py
++++ b/threestudio/utils/ops.py
+@@ -5,13 +5,24 @@ import numpy as np
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
+-from igl import fast_winding_number_for_meshes, point_mesh_squared_distance, read_obj
++import igl
+ from torch.autograd import Function
+ from torch.cuda.amp import custom_bwd, custom_fwd
+ 
+ import threestudio
+ from threestudio.utils.typing import *
+ 
++fast_winding_number_for_meshes = getattr(
++    igl, "fast_winding_number_for_meshes", igl.fast_winding_number
++)
++point_mesh_squared_distance = igl.point_mesh_squared_distance
++
++
++def read_obj(path, dtype=float):
++    if hasattr(igl, "read_obj"):
++        return igl.read_obj(path, dtype)
++    return igl.readOBJ(path)
++
+ 
+ def dot(x, y):
+     return torch.sum(x * y, -1, keepdim=True)

@@ -1,0 +1,360 @@
+{
+  "checked_at": "2026-06-10T15:39:31",
+  "experiment_directory": "/home3/yaocb/kongjianzhineng/threestudio/outputs/object_b_cactus/dreamfusion_sds_cactus@20260609-232415",
+  "status": {
+    "has_mesh": true,
+    "has_material": true,
+    "has_texture": true,
+    "has_video": true,
+    "has_checkpoint": true
+  },
+  "files": {
+    "mesh": [
+      {
+        "path": "save/it10000-export/model.obj",
+        "size_mb": 104.655,
+        "modified_at": "2026-06-10T15:39:29"
+      },
+      {
+        "path": "save/it10000-export-lowres-128/model.obj",
+        "size_mb": 22.081,
+        "modified_at": "2026-06-10T13:56:09"
+      }
+    ],
+    "material": [
+      {
+        "path": "save/it10000-export/model.mtl",
+        "size_mb": 0.0,
+        "modified_at": "2026-06-10T15:39:24"
+      },
+      {
+        "path": "save/it10000-export-lowres-128/model.mtl",
+        "size_mb": 0.0,
+        "modified_at": "2026-06-10T13:56:09"
+      }
+    ],
+    "texture_or_image": [
+      {
+        "path": "save/it10000-export/texture_kd.jpg",
+        "size_mb": 0.858,
+        "modified_at": "2026-06-10T15:39:24"
+      },
+      {
+        "path": "save/it10000-test/119.png",
+        "size_mb": 0.185,
+        "modified_at": "2026-06-10T13:56:23"
+      },
+      {
+        "path": "save/it10000-test/118.png",
+        "size_mb": 0.185,
+        "modified_at": "2026-06-10T13:56:23"
+      },
+      {
+        "path": "save/it10000-test/117.png",
+        "size_mb": 0.186,
+        "modified_at": "2026-06-10T13:56:23"
+      },
+      {
+        "path": "save/it10000-test/116.png",
+        "size_mb": 0.185,
+        "modified_at": "2026-06-10T13:56:23"
+      },
+      {
+        "path": "save/it10000-test/115.png",
+        "size_mb": 0.185,
+        "modified_at": "2026-06-10T13:56:23"
+      },
+      {
+        "path": "save/it10000-test/114.png",
+        "size_mb": 0.184,
+        "modified_at": "2026-06-10T13:56:23"
+      },
+      {
+        "path": "save/it10000-test/113.png",
+        "size_mb": 0.185,
+        "modified_at": "2026-06-10T13:56:23"
+      },
+      {
+        "path": "save/it10000-test/112.png",
+        "size_mb": 0.185,
+        "modified_at": "2026-06-10T13:56:23"
+      },
+      {
+        "path": "save/it10000-test/111.png",
+        "size_mb": 0.187,
+        "modified_at": "2026-06-10T13:56:23"
+      },
+      {
+        "path": "save/it10000-test/110.png",
+        "size_mb": 0.187,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/109.png",
+        "size_mb": 0.188,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/108.png",
+        "size_mb": 0.19,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/107.png",
+        "size_mb": 0.191,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/106.png",
+        "size_mb": 0.192,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/105.png",
+        "size_mb": 0.192,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/104.png",
+        "size_mb": 0.192,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/103.png",
+        "size_mb": 0.192,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/102.png",
+        "size_mb": 0.192,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/101.png",
+        "size_mb": 0.193,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/100.png",
+        "size_mb": 0.193,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/99.png",
+        "size_mb": 0.193,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/98.png",
+        "size_mb": 0.194,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/97.png",
+        "size_mb": 0.196,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/96.png",
+        "size_mb": 0.198,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/95.png",
+        "size_mb": 0.201,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/94.png",
+        "size_mb": 0.206,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/93.png",
+        "size_mb": 0.209,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/92.png",
+        "size_mb": 0.213,
+        "modified_at": "2026-06-10T13:56:22"
+      },
+      {
+        "path": "save/it10000-test/91.png",
+        "size_mb": 0.215,
+        "modified_at": "2026-06-10T13:56:22"
+      }
+    ],
+    "video": [
+      {
+        "path": "save/it10000-test.mp4",
+        "size_mb": 1.78,
+        "modified_at": "2026-06-10T13:56:24"
+      }
+    ],
+    "checkpoint": [
+      {
+        "path": "ckpts/last.ckpt",
+        "size_mb": 144.437,
+        "modified_at": "2026-06-09T23:47:10"
+      },
+      {
+        "path": "ckpts/epoch=0-step=10000.ckpt",
+        "size_mb": 144.437,
+        "modified_at": "2026-06-09T23:47:10"
+      }
+    ],
+    "metric_or_log": [
+      {
+        "path": "tb_logs/version_0/events.out.tfevents.1781018655.user-MS03-CE0-000.1404583.0",
+        "size_mb": 7.609,
+        "modified_at": "2026-06-09T23:47:11"
+      },
+      {
+        "path": "csv_logs/version_0/metrics.csv",
+        "size_mb": 1.601,
+        "modified_at": "2026-06-09T23:47:11"
+      },
+      {
+        "path": "tb_logs/version_0/hparams.yaml",
+        "size_mb": 0.0,
+        "modified_at": "2026-06-09T23:24:26"
+      },
+      {
+        "path": "configs/raw.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "configs/parsed.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/requirements.txt",
+        "size_mb": 0.001,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/requirements-dev.txt",
+        "size_mb": 0.0,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/load/models/stable-diffusion-2-1-base-mirror/model_index.json",
+        "size_mb": 0.001,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/zero123-geometry.yaml",
+        "size_mb": 0.004,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/stable-zero123.yaml",
+        "size_mb": 0.004,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/prolificdreamer.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/prolificdreamer-scene.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/magic123-coarse-sd.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/latentnerf-refine.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/instructnerf2nerf.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/gradio/latentnerf.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/load/models/stable-diffusion-2-1-base-mirror/vae/config.json",
+        "size_mb": 0.001,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/load/models/stable-diffusion-2-1-base-mirror/feature_extractor/preprocessor_config.json",
+        "size_mb": 0.0,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/sdi.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/gradio/fantasia3d.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/fantasia3d-texture.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/experimental/unified-guidance/prolificdreamer-hifa.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/control4d-static.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/load/models/stable-diffusion-2-1-base-mirror/unet/config.json",
+        "size_mb": 0.001,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/load/models/stable-diffusion-2-1-base-mirror/tokenizer/merges.txt",
+        "size_mb": 0.5,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/experimental/prolificdreamer-importance.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/dreamfusion-sd.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/debugging/controlnet-canny.yaml",
+        "size_mb": 0.001,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/.pre-commit-config.yaml",
+        "size_mb": 0.001,
+        "modified_at": "2026-06-09T23:24:17"
+      },
+      {
+        "path": "code/configs/prolificdreamer-scene-hifa.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-09T23:24:17"
+      }
+    ]
+  }
+}

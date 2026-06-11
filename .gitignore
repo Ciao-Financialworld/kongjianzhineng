@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local logs and caches
+*.log
+.cache/
+.threestudio_cache/
+wandb/
+lightning_logs/
+
+# Large ML artifacts
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Large generated assets
+*.mp4
+*.mov
+*.avi
+*.npy
+*.npz
+
+# threestudio local heavy directories
+threestudio/outputs/
+threestudio/load/models/
+threestudio/load/zero123/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

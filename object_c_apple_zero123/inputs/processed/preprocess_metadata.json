@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-06-08T12:54:12.360743+00:00",
+  "source_image": "E:\\OneDrive - stu.ouc.edu.cn\\1研究生课程\\深度学习与空间智能\\期末作业\\object_c_apple_zero123\\inputs\\manual\\apple_gpt_image.png",
+  "source_image_name": "apple_gpt_image.png",
+  "original_width": 1254,
+  "original_height": 1254,
+  "output_width": 512,
+  "output_height": 512,
+  "output_format": "RGBA PNG",
+  "background_removal_method": "rembg",
+  "method_notes": [
+    "rembg"
+  ],
+  "padding_ratio": 0.14,
+  "target_size": 512,
+  "bbox_x1": 212,
+  "bbox_y1": 244,
+  "bbox_x2": 1030,
+  "bbox_y2": 962,
+  "crop_width": 818,
+  "crop_height": 718,
+  "canvas_side_before_resize": 1046,
+  "alpha_nonzero_ratio": 0.429882,
+  "alpha_mean": 107.283112,
+  "alpha_min": 0.0,
+  "alpha_max": 255.0,
+  "assignment_note": "物体C：单张真实苹果照片 -> 去背景透明PNG -> Stable Zero123 / threestudio 生成3D模型。"
+}

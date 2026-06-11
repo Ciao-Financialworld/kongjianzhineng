@@ -1,0 +1,520 @@
+{
+  "checked_at": "2026-06-09T10:36:53",
+  "experiment_directory": "/home3/yaocb/kongjianzhineng/threestudio/outputs/object_c_apple/stable_zero123_apple@20260608-233623",
+  "status": {
+    "has_mesh": true,
+    "has_material": true,
+    "has_texture": true,
+    "has_video": true,
+    "has_checkpoint": true
+  },
+  "files": {
+    "mesh": [
+      {
+        "path": "save/it10000-export/model.obj",
+        "size_mb": 43.359,
+        "modified_at": "2026-06-09T10:36:52"
+      },
+      {
+        "path": "tb_logs/version_0/events.out.tfevents.1780932983.user-MS03-CE0-000.396613.0",
+        "size_mb": 24.266,
+        "modified_at": "2026-06-09T01:38:18"
+      }
+    ],
+    "material": [
+      {
+        "path": "save/it10000-export/model.mtl",
+        "size_mb": 0.0,
+        "modified_at": "2026-06-09T10:36:49"
+      },
+      {
+        "path": "tb_logs/version_0/events.out.tfevents.1780932983.user-MS03-CE0-000.396613.0",
+        "size_mb": 24.266,
+        "modified_at": "2026-06-09T01:38:18"
+      }
+    ],
+    "texture_or_image": [
+      {
+        "path": "save/it10000-export/texture_kd.jpg",
+        "size_mb": 0.62,
+        "modified_at": "2026-06-09T10:36:49"
+      },
+      {
+        "path": "tb_logs/version_0/events.out.tfevents.1780932983.user-MS03-CE0-000.396613.0",
+        "size_mb": 24.266,
+        "modified_at": "2026-06-09T01:38:18"
+      },
+      {
+        "path": "save/all_training_images.png",
+        "size_mb": 0.015,
+        "modified_at": "2026-06-08T23:36:39"
+      },
+      {
+        "path": "code/extern/ldm_zero123/modules/image_degradation/utils/test.png",
+        "size_mb": 0.421,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/load/images/apple_rgba.png",
+        "size_mb": 0.251,
+        "modified_at": "2026-06-08T23:36:23"
+      }
+    ],
+    "video": [
+      {
+        "path": "save/it10000-test.mp4",
+        "size_mb": 0.648,
+        "modified_at": "2026-06-09T10:34:05"
+      },
+      {
+        "path": "save/it10000-val.mp4",
+        "size_mb": 0.251,
+        "modified_at": "2026-06-09T01:38:21"
+      },
+      {
+        "path": "tb_logs/version_0/events.out.tfevents.1780932983.user-MS03-CE0-000.396613.0",
+        "size_mb": 24.266,
+        "modified_at": "2026-06-09T01:38:18"
+      },
+      {
+        "path": "save/it9900-val.mp4",
+        "size_mb": 0.24,
+        "modified_at": "2026-06-09T01:37:09"
+      },
+      {
+        "path": "save/it9800-val.mp4",
+        "size_mb": 0.252,
+        "modified_at": "2026-06-09T01:35:57"
+      },
+      {
+        "path": "save/it9700-val.mp4",
+        "size_mb": 0.247,
+        "modified_at": "2026-06-09T01:34:45"
+      },
+      {
+        "path": "save/it9600-val.mp4",
+        "size_mb": 0.244,
+        "modified_at": "2026-06-09T01:33:33"
+      },
+      {
+        "path": "save/it9500-val.mp4",
+        "size_mb": 0.251,
+        "modified_at": "2026-06-09T01:32:21"
+      },
+      {
+        "path": "save/it9400-val.mp4",
+        "size_mb": 0.249,
+        "modified_at": "2026-06-09T01:31:09"
+      },
+      {
+        "path": "save/it9300-val.mp4",
+        "size_mb": 0.258,
+        "modified_at": "2026-06-09T01:29:57"
+      },
+      {
+        "path": "save/it9200-val.mp4",
+        "size_mb": 0.244,
+        "modified_at": "2026-06-09T01:28:44"
+      },
+      {
+        "path": "save/it9100-val.mp4",
+        "size_mb": 0.247,
+        "modified_at": "2026-06-09T01:27:32"
+      },
+      {
+        "path": "save/it9000-val.mp4",
+        "size_mb": 0.252,
+        "modified_at": "2026-06-09T01:26:18"
+      },
+      {
+        "path": "save/it8900-val.mp4",
+        "size_mb": 0.257,
+        "modified_at": "2026-06-09T01:25:05"
+      },
+      {
+        "path": "save/it8800-val.mp4",
+        "size_mb": 0.249,
+        "modified_at": "2026-06-09T01:23:53"
+      },
+      {
+        "path": "save/it8700-val.mp4",
+        "size_mb": 0.247,
+        "modified_at": "2026-06-09T01:22:41"
+      },
+      {
+        "path": "save/it8600-val.mp4",
+        "size_mb": 0.254,
+        "modified_at": "2026-06-09T01:21:28"
+      },
+      {
+        "path": "save/it8500-val.mp4",
+        "size_mb": 0.243,
+        "modified_at": "2026-06-09T01:20:16"
+      },
+      {
+        "path": "save/it8400-val.mp4",
+        "size_mb": 0.246,
+        "modified_at": "2026-06-09T01:19:03"
+      },
+      {
+        "path": "save/it8300-val.mp4",
+        "size_mb": 0.25,
+        "modified_at": "2026-06-09T01:17:50"
+      },
+      {
+        "path": "save/it8200-val.mp4",
+        "size_mb": 0.245,
+        "modified_at": "2026-06-09T01:16:38"
+      },
+      {
+        "path": "save/it8100-val.mp4",
+        "size_mb": 0.243,
+        "modified_at": "2026-06-09T01:15:25"
+      },
+      {
+        "path": "save/it8000-val.mp4",
+        "size_mb": 0.251,
+        "modified_at": "2026-06-09T01:14:13"
+      },
+      {
+        "path": "save/it7900-val.mp4",
+        "size_mb": 0.25,
+        "modified_at": "2026-06-09T01:13:01"
+      },
+      {
+        "path": "save/it7800-val.mp4",
+        "size_mb": 0.248,
+        "modified_at": "2026-06-09T01:11:49"
+      },
+      {
+        "path": "save/it7700-val.mp4",
+        "size_mb": 0.255,
+        "modified_at": "2026-06-09T01:10:37"
+      },
+      {
+        "path": "save/it7600-val.mp4",
+        "size_mb": 0.255,
+        "modified_at": "2026-06-09T01:09:25"
+      },
+      {
+        "path": "save/it7500-val.mp4",
+        "size_mb": 0.242,
+        "modified_at": "2026-06-09T01:08:13"
+      },
+      {
+        "path": "save/it7400-val.mp4",
+        "size_mb": 0.249,
+        "modified_at": "2026-06-09T01:07:01"
+      },
+      {
+        "path": "save/it7300-val.mp4",
+        "size_mb": 0.243,
+        "modified_at": "2026-06-09T01:05:49"
+      }
+    ],
+    "checkpoint": [
+      {
+        "path": "tb_logs/version_0/events.out.tfevents.1780932983.user-MS03-CE0-000.396613.0",
+        "size_mb": 24.266,
+        "modified_at": "2026-06-09T01:38:18"
+      },
+      {
+        "path": "ckpts/last.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:38:17"
+      },
+      {
+        "path": "ckpts/epoch=0-step=10000.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:38:17"
+      },
+      {
+        "path": "ckpts/epoch=0-step=9900.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:37:05"
+      },
+      {
+        "path": "ckpts/epoch=0-step=9800.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:35:53"
+      },
+      {
+        "path": "ckpts/epoch=0-step=9700.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:34:41"
+      },
+      {
+        "path": "ckpts/epoch=0-step=9600.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:33:29"
+      },
+      {
+        "path": "ckpts/epoch=0-step=9500.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:32:16"
+      },
+      {
+        "path": "ckpts/epoch=0-step=9400.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:31:04"
+      },
+      {
+        "path": "ckpts/epoch=0-step=9300.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:29:52"
+      },
+      {
+        "path": "ckpts/epoch=0-step=9200.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:28:40"
+      },
+      {
+        "path": "ckpts/epoch=0-step=9100.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:27:27"
+      },
+      {
+        "path": "ckpts/epoch=0-step=9000.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:26:14"
+      },
+      {
+        "path": "ckpts/epoch=0-step=8900.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:25:01"
+      },
+      {
+        "path": "ckpts/epoch=0-step=8800.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:23:49"
+      },
+      {
+        "path": "ckpts/epoch=0-step=8700.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:22:36"
+      },
+      {
+        "path": "ckpts/epoch=0-step=8600.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:21:23"
+      },
+      {
+        "path": "ckpts/epoch=0-step=8500.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:20:11"
+      },
+      {
+        "path": "ckpts/epoch=0-step=8400.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:18:58"
+      },
+      {
+        "path": "ckpts/epoch=0-step=8300.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:17:46"
+      },
+      {
+        "path": "ckpts/epoch=0-step=8200.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:16:33"
+      },
+      {
+        "path": "ckpts/epoch=0-step=8100.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:15:21"
+      },
+      {
+        "path": "ckpts/epoch=0-step=8000.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:14:08"
+      },
+      {
+        "path": "ckpts/epoch=0-step=7900.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:12:56"
+      },
+      {
+        "path": "ckpts/epoch=0-step=7800.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:11:44"
+      },
+      {
+        "path": "ckpts/epoch=0-step=7700.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:10:32"
+      },
+      {
+        "path": "ckpts/epoch=0-step=7600.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:09:21"
+      },
+      {
+        "path": "ckpts/epoch=0-step=7500.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:08:09"
+      },
+      {
+        "path": "ckpts/epoch=0-step=7400.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:06:56"
+      },
+      {
+        "path": "ckpts/epoch=0-step=7300.ckpt",
+        "size_mb": 144.528,
+        "modified_at": "2026-06-09T01:05:44"
+      }
+    ],
+    "log_or_config": [
+      {
+        "path": "tb_logs/version_0/events.out.tfevents.1780932983.user-MS03-CE0-000.396613.0",
+        "size_mb": 24.266,
+        "modified_at": "2026-06-09T01:38:18"
+      },
+      {
+        "path": "tb_logs/version_0/hparams.yaml",
+        "size_mb": 0.0,
+        "modified_at": "2026-06-08T23:36:39"
+      },
+      {
+        "path": "configs/raw.yaml",
+        "size_mb": 0.004,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "configs/parsed.yaml",
+        "size_mb": 0.004,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/requirements-dev.txt",
+        "size_mb": 0.0,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/docker/compose.yaml",
+        "size_mb": 0.001,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/latentnerf.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/instructnerf2nerf.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/experimental/unified-guidance/prolificdreamer.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/prolificdreamer.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/prolificdreamer-geometry.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/latentnerf-refine.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/experimental/imagecondition_zero123nerf.yaml",
+        "size_mb": 0.004,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/debugging/stablediffusion.yaml",
+        "size_mb": 0.001,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/debugging/instructpix2pix.yaml",
+        "size_mb": 0.0,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/sjc.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/gradio/sjc.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/fantasia3d.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/experimental/prolificdreamer-importance.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/dreamfusion-sd.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/dreamfusion-sd-eff.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/control4d-static.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/zero123.yaml",
+        "size_mb": 0.004,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/zero123-geometry.yaml",
+        "size_mb": 0.004,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/sketchshape.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/prolificdreamer-scene-hifa.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/magic3d-refine-sd.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/magic3d-coarse-if.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/magic123-hifa-refine-sd.yaml",
+        "size_mb": 0.003,
+        "modified_at": "2026-06-08T23:36:23"
+      },
+      {
+        "path": "code/configs/gradio/textmesh-if.yaml",
+        "size_mb": 0.002,
+        "modified_at": "2026-06-08T23:36:23"
+      }
+    ]
+  }
+}
